@@ -123,3 +123,6 @@ class Maze:
 
 
 Game.start()
+
+
+#liuglioy7gi
